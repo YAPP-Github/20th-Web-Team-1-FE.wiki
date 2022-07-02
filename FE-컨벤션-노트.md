@@ -1,0 +1,23 @@
+## 파일 컨벤션
+
+```text
+// 하나의 컴포넌트 디렉터리 구성
+
+ComponentA
+  - index.tsx                   // 컴포넌트 파일
+  - ComponentA.styled.ts        // 컴포넌트 스타일 파일
+  - ComponentA.type.ts          // 컴포넌트 타입 파일
+  - ComponentA`s Custom Hook 1  // 컴포넌트A 에서 필요한 커스텀훅 파일 1 (필요 시)
+  - ...                         // 컴포넌트A 에서 필요한 커스텀훅 파일 N (필요 시)
+```
++ global 하게 사용되는 Custom Hook 은 `hooks` 디렉터리에 위치할 것
++ 전역적인 상태(state)는 recoil store 를 통해 관리하고 컴포넌트(index.tsx)에서 직접적으로 사용
+
+
+## 스타일링 컨벤션
+
+> CSS in JS 컨셉에 맞게, 기본적으로 `Styled-Component` 를 적용
+
++ className 로 CSS 클래스를 통한 스타일링 사용 **불가능**
++ 그 외 선택자(가상클래스, 자식클래스)를 활용하는 것 **가능**
++ 요소 간 depth 가 깊을 경우, 적절히 컴포넌트화 할 것
