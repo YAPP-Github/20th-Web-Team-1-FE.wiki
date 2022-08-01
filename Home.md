@@ -1,3 +1,4 @@
 Welcome to the 20th-Web-Team-1-FE wiki!
 
-> Home 은 어떤 식으로 구성을 할까나..🥲🧐
+![og_image](https://user-images.githubusercontent.com/50790145/182204254-fc929694-f632-428e-af5a-90e8b61b909b.png)
+
